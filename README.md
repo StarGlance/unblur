@@ -50,10 +50,12 @@ v1.0.0
 把仓库 clone 到 skills 目录，目录名用 `unblur`：
 
 ```bash
-git clone <repo-url> ~/.minimax/skills/unblur
+git clone https://github.com/StarGlance/unblur.git ~/.minimax/skills/unblur
 ```
 
 Claude Code 换成 `~/.claude/skills/unblur`，Cursor 换成 `~/.cursor/skills/unblur`。也可以直接把仓库链接发给正在用的 AI，加一句「从这个仓库把 unblur 装到你的 skills 目录里」。
+
+Codex CLI、DeepSeek Harness 等其他读取 `SKILL.md` 的宿主也能直接用这份文件，放进各自的 skill 目录即可。
 
 无依赖、无脚本、无配置；核心逻辑在 `SKILL.md`，示例与记忆规则在 `references/`。
 
@@ -156,10 +158,12 @@ If the request is already clear and only needs execution, don't — it costs you
 Clone the repository into your skills directory, named `unblur`:
 
 ```bash
-git clone <repo-url> ~/.minimax/skills/unblur
+git clone https://github.com/StarGlance/unblur.git ~/.minimax/skills/unblur
 ```
 
 For Claude Code use `~/.claude/skills/unblur`; for Cursor use `~/.cursor/skills/unblur`. Or send the repository link to the AI you're using with: "Install unblur from this repository into your skills directory."
+
+Codex CLI, DeepSeek Harness and any other host that reads `SKILL.md` can use the same files — drop them into that host's skills directory.
 
 No dependencies, no scripts, no configuration; the core logic lives in `SKILL.md`, with examples and memory rules under `references/`.
 
